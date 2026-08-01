@@ -1,0 +1,28 @@
+{
+  "files": [
+    {
+      "id": "file-001",
+      "title": "Template Kalender Konten",
+      "description": "Template sederhana untuk menyusun jadwal konten bisnis dan media sosial.",
+      "download_url": "https://domainkamu.com/files/template-kalender-konten.xlsx",
+      "share_text": "Download Template Kalender Konten melalui aplikasi MarkeThink.",
+      "active": true
+    },
+    {
+      "id": "file-002",
+      "title": "Panduan Digital Marketing",
+      "description": "Panduan praktis mengenai dasar pemasaran digital untuk bisnis dan UMKM.",
+      "download_url": "https://domainkamu.com/files/panduan-digital-marketing.pdf",
+      "share_text": "Download Panduan Digital Marketing melalui aplikasi MarkeThink.",
+      "active": true
+    },
+    {
+      "id": "file-003",
+      "title": "Template Proposal Kerja Sama",
+      "description": "Template proposal kerja sama bisnis yang dapat langsung diedit dan disesuaikan.",
+      "download_url": "https://domainkamu.com/files/template-proposal-kerja-sama.docx",
+      "share_text": "Download Template Proposal Kerja Sama melalui aplikasi MarkeThink.",
+      "active": true
+    }
+  ]
+}
